@@ -72,4 +72,4 @@ matplotlib
 Sample - Superstore.csv — raw dataset
 notes.ipynb — full analysis notebook (cleaning, EDA, feature engineering, modeling, forecasting)
 
-live demo-(https://fraud-detection-api-r37w.onrender.com/docs)
+
